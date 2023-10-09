@@ -32,8 +32,8 @@ We have a centralized function for handling this task, which has the following s
 ```game.mosh.initRollCheck(rollString,aimFor,attribute,skill,skillValue,weapon);```
 
 Here are the parameters:
-* `rollString`: The roll string you want to perform. This supports [-] or [+], with rolls typically looking like this: '1d100 [+]'. If null, the user is prompted to select one.
-* `aimFor`: Define what direction advantage is. If a lower number is better, put 'low. If a higher number is better, put 'high'. If null, the user is prompted to select one.
+* `rollString`: The roll string you want to perform. If null, the user is prompted to select one.
+* `aimFor`: Define what direction advantage is. You can put 'low' or 'high'. If null, the user is prompted to select one.
 * `attribute`: Which character attribute does this roll use? If null, the user is prompted to select one.
 * `skill`: Which character skill does this roll use? If null, the user is prompted to select one.
 * `skillValue`: What is the bonus for the selected skill? If null, the user is prompted to select one.
@@ -59,7 +59,7 @@ Here are the parameters:
 * `fieldAddress`: The location in the actor object for the value you want to change.
 * `modValue`: If you want to change this value by a specific amount, specify the integer here.
 * `modRollString`: If you want to change this value by a roll, specify the roll string here.
-* `outputChatMsg`: Boolean, do you want to output a chat message directly? Choose false if you just want the data returned for use elsewhere.
+* `outputChatMsg`: Boolean, do you want to output a chat message directly?
 
 Here is an example macro for reducing stress by 1:
 
