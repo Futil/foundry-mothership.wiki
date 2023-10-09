@@ -19,6 +19,7 @@ Here is an example macro for rolling a regular Gunshot Wound:
 ```game.mosh.initRollTable(`XjDU2xFOWEasaZK0`,`1d10`,`low`,true,false,null,null);```
 
 Here is an example macro for rolling a Bleeding Wound with Advantage:
+
 ```game.mosh.initRollTable(`ata3fRz3uoPfNCLh`,`1d10 [+]`,`low`,true,false,null,null);```
 
 Here is an example macro for rolling a standard 1e Stress-based panic check:
@@ -40,6 +41,7 @@ Here is an example macro for rolling a regular Body Save:
 ```game.mosh.initRollCheck('1d100','low','body',null,null,null);```
 
 Here is an example macro for rolling a Fear Save with Advantage:
+
 ```game.mosh.initRollCheck('1d100 [+]','low','fear',null,null,null);```
 
 Here is an example macro showing how you can trigger an attack roll for a weapon:
