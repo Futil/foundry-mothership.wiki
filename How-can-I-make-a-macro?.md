@@ -7,7 +7,7 @@ We have a centralized function for handling this task, which has the following s
 ```game.mosh.initRollTable(tableName,rollString,aimFor,zeroBased,checkCrit,rollAgainst,comparison);```
 
 Here are the parameters:
-* **tableName:** The Document ID for a table in the Compendium. This can be any table, even one that exists outside of the system!
+* **tableName:** The Document ID for a table in the Compendium. This can be any table in the Compendium!
 * **rollString:** The roll string you want to perform. This supports [-] or [+], with rolls typically looking like this: '1d100 [+]'.
 * **aimFor:** Define what direction advantage is. If a lower number is better, put 'low. If a higher number is better, put 'high'.
 * **zeroBased:** Is this a zero based roll (0-9 or 0-99), or is this a regular roll?
