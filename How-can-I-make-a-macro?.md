@@ -2,6 +2,9 @@ Hello Warden!
 
 You might run across a situation where you need to create a macro that we don't have in the system. If you do, we have some step-by-step instructions on how to do so.
 
+You can make a macro by clicking on an empty space on the hotbar, set the Type to Script, and enter some code!
+![image](https://github.com/Futil/foundry-mothership/assets/17795348/b3eb4864-01d5-49aa-9508-800c652340d3)
+
 ## Rolling on a Table
 We have a centralized function for handling this task, which has the following structure:
 ```game.mosh.initRollTable(tableName,rollString,aimFor,zeroBased,checkCrit,rollAgainst,comparison);```
