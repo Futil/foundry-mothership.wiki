@@ -78,7 +78,7 @@ We have a centralized function for handling this task, which has the following s
 ```game.mosh.initModifyItem(itemId,addAmount);```
 
 Here are the parameters:
-* `itemId`: The Document ID for an item in the Compendium. This can be any item, even one that exists outside of the system!
+* `itemId`: The Document ID for an item in the Compendium. This can be any item in the Compendium!
 * `addAmount`: An integer value describing how many of this item you want to add
 
 Here is an example macro for adding/increasing the Nightmares condition of a player by 1:
