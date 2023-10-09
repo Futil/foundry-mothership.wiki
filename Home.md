@@ -21,4 +21,4 @@ Backlog _(these are not committed to yet)_
 
 ## Information for Developers & Contributors
 * Actor Functions _(coming soon)_
-* Settings_ (coming soon)_
+* Settings _(coming soon)_
