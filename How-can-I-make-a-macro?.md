@@ -16,6 +16,7 @@ Here are the parameters:
 * **comparison:** If this is comparing against a player attribute, do we want a higher number or a lower number?
 
 Here is an example macro for rolling a regular Gunshot Wound:
+
 ```game.mosh.initRollTable(`XjDU2xFOWEasaZK0`,`1d10`,`low`,true,false,null,null);```
 
 Here is an example macro for rolling a Bleeding Wound with Advantage:
@@ -23,6 +24,7 @@ Here is an example macro for rolling a Bleeding Wound with Advantage:
 ```game.mosh.initRollTable(`ata3fRz3uoPfNCLh`,`1d10 [+]`,`low`,true,false,null,null);```
 
 Here is an example macro for rolling a standard 1e Stress-based panic check:
+
 ```game.mosh.initRollTable(`ypcoikqHLhnc9tNs`,`1d20`,`high`,false,false,'system.other.stress.value','>');```
 
 ## Rolling a Check or Save
@@ -38,6 +40,7 @@ Here are the parameters:
 * **weapon:** The weapon (item) object. If null, this is not an attack.
 
 Here is an example macro for rolling a regular Body Save:
+
 ```game.mosh.initRollCheck('1d100','low','body',null,null,null);```
 
 Here is an example macro for rolling a Fear Save with Advantage:
@@ -45,6 +48,7 @@ Here is an example macro for rolling a Fear Save with Advantage:
 ```game.mosh.initRollCheck('1d100 [+]','low','fear',null,null,null);```
 
 Here is an example macro showing how you can trigger an attack roll for a weapon:
+
 ```game.mosh.initRollCheck(null,'low','combat',null,null,[weapon object]);```
 
 ## Modifying an Actor
@@ -58,12 +62,15 @@ Here are the parameters:
 * **outputChatMsg:** Boolean, do you want to output a chat message directly? Choose false if you just want the data returned for use elsewhere.
 
 Here is an example macro for reducing stress by 1:
+
 ```game.mosh.initModifyActor('system.other.stress.value',-1,null,true);```
 
 Here is an example macro for reducing a character's Strength by -1d10:
+
 ```game.mosh.initModifyActor('system.stats.strength.value',null,'-1d10',true);```
 
 Here is an example macro for increasing a character's Maximum Stress by 1d10:
+
 ```game.mosh.initModifyActor('system.other.stress.max',null,'1d10',true);```
 
 ## Modifying an Actor's Item
@@ -75,7 +82,9 @@ Here are the parameters:
 * **addAmount:** An integer value describing how many of this item you want to add
 
 Here is an example macro for adding/increasing the Nightmares condition of a player by 1:
+
 ```game.mosh.initModifyItem('MLPSYfWrwY6R7JDy',1);```
 
 Here is an example macro for adding 6 Bleeding to a character:
+
 ```game.mosh.initModifyItem('pxtF1NfletmoFFGV',6);```
