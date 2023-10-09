@@ -1,5 +1,20 @@
 Welcome to the foundry-mothership wiki!
 
+## Roadmap
+Active Development
+* Updating ships for 1e now that the final version of Shipbreaker's Toolkit is out
+* Adding pop-up information about cover bonuses when clicking on 'Armor'
+* Updating creatures for 1e now that the final versions of Another Bug Hunt & Unconfirmed Contact Reports are out
+
+Design Phase
+* Adding contractors
+
+Backlog _(these are not committed to yet)_
+* Update Mothership APP JSON ingestion to leverage our new Conditions
+* Pets
+* Wound-specific conditions _(and associated macros)_
+* Move all written text to _en.json_ and think about possible localization needs
+
 ## Information for Developers & Contributors
 * Nothing here yet, stay tuned!
 
