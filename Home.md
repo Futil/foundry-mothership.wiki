@@ -10,15 +10,15 @@ Design Phase
 * Adding contractors
 
 Backlog _(these are not committed to yet)_
-* Update Mothership APP JSON ingestion to leverage our new Conditions
+* Update Mothership App JSON ingestion to leverage our new Conditions
 * Pets
 * Wound-specific conditions _(and associated macros)_
 * Move all written text to _en.json_ and think about possible localization needs
 
 ## Information for Wardens
-* Feature Overview (coming soon)
+* Feature Overview _(coming soon)_
 * [How can I make a macro?](https://github.com/Futil/foundry-mothership/wiki/How-can-I-make-a-macro%3F)
 
 ## Information for Developers & Contributors
-* Actor Functions (coming soon)
-* Settings (coming soon)
+* Actor Functions _(coming soon)_
+* Settings_ (coming soon)_
