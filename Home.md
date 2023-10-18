@@ -3,7 +3,7 @@ Welcome to the foundry-mothership wiki!
 ## Roadmap
 Active Development
 * Updating ships for 1e now that the final version of Shipbreaker's Toolkit is out
-* Adding pop-up information about cover bonuses when clicking on 'Armor'
+* Adding pop-up information about cover bonuses
 * Updating creatures for 1e now that the final versions of Another Bug Hunt & Unconfirmed Contact Reports are out
 * Adding Skill bonuses to the 'Add Skill' pop-up dialog
 
