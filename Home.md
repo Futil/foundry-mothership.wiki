@@ -17,6 +17,7 @@ Backlog _(these have not been started or committed to yet)_
 
 ## Information for Wardens
 * Feature Overview _(coming soon)_
+* Settings
 * [How can I make a macro?](https://github.com/Futil/foundry-mothership/wiki/How-can-I-make-a-macro%3F)
 
 ## Information for Developers & Contributors
