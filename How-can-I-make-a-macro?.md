@@ -11,7 +11,7 @@ We have a centralized function for handling this task, which has the following s
 
 Here are the parameters:
 * `tableId` ``string``: The Document ID for a table in the Compendium. This can be any table in the Compendium!
-* `rollString` ```string```: The roll string you want to perform. This supports [-] or [+], with rolls typically looking like this: '1d100 [+]'.
+* `rollString` _(string)_: The roll string you want to perform. This supports [-] or [+], with rolls typically looking like this: '1d100 [+]'.
 * `aimFor` `string`: Define what direction advantage is. If a lower number is better, put 'low'. If a higher number is better, put 'high'.
 * `zeroBased` `boolean`: Is this a zero based roll (0-9 or 0-99), or is this a regular roll?
 * `checkCrit` `boolean`: Should we check for a critical hit? (doubles)
