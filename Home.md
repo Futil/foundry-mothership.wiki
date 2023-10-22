@@ -16,8 +16,8 @@ Backlog _(these have not been started or committed to yet)_
 * Move all written text to _en.json_ and think about possible localization needs
 
 ## Information for Wardens
-* Feature Overview _(coming soon)_
-* [Settings](https://github.com/Futil/foundry-mothership/wiki/System-Settings)
+* [System Features](https://github.com/Futil/foundry-mothership/wiki/System-Features)
+* [System Settings](https://github.com/Futil/foundry-mothership/wiki/System-Settings)
 * [How can I make a macro?](https://github.com/Futil/foundry-mothership/wiki/How-can-I-make-a-macro%3F)
 
 ## Information for Developers & Contributors
