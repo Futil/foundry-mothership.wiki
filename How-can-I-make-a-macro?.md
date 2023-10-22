@@ -35,12 +35,12 @@ We have a centralized function for handling this task, which has the following s
 ```game.mosh.initRollCheck(rollString,aimFor,attribute,skill,skillValue,weapon);```
 
 Here are the parameters:
-* `rollString`: The roll string you want to perform. If null, the user is prompted to select one.
-* `aimFor`: Define what direction advantage is. You can put 'low' or 'high'. If null, the user is prompted to select one.
-* `attribute`: Which character attribute does this roll use? If null, the user is prompted to select one.
-* `skill`: Which character skill does this roll use? If null, the user is prompted to select one.
-* `skillValue`: What is the bonus for the selected skill? If null, the user is prompted to select one.
-* `weapon`: The weapon (item) object. If null, this is not an attack.
+* `rollString` `string`: The roll string you want to perform. If null, the user is prompted to select one.
+* `aimFor` `string`: Define what direction advantage is. You can put 'low' or 'high'. If null, the user is prompted to select one.
+* `attribute` `string`: Which character attribute does this roll use? If null, the user is prompted to select one.
+* `skill` `string`: Which character skill does this roll use? If null, the user is prompted to select one.
+* `skillValue` `number`: What is the bonus for the selected skill? If null, the user is prompted to select one.
+* `weapon` `object`: The weapon (item) object. If null, this is not an attack.
 
 Here is an example macro for rolling a regular Body Save:
 
@@ -59,10 +59,10 @@ We have a centralized function for handling this task, which has the following s
 ```game.mosh.initModifyActor(fieldAddress,modValue,modRollString,outputChatMsg);```
 
 Here are the parameters:
-* `fieldAddress`: The location in the actor object for the value you want to change.
-* `modValue`: If you want to change this value by a specific amount, specify the integer here.
-* `modRollString`: If you want to change this value by a roll, specify the roll string here.
-* `outputChatMsg`: Boolean, do you want to output a chat message directly?
+* `fieldAddress` `string`: The location in the actor object for the value you want to change.
+* `modValue` `number`: If you want to change this value by a specific amount, specify the integer here.
+* `modRollString` `string`: If you want to change this value by a roll, specify the roll string here.
+* `outputChatMsg` `boolean`: Do you want to output a chat message directly?
 
 Here is an example macro for reducing stress by 1:
 
@@ -81,8 +81,8 @@ We have a centralized function for handling this task, which has the following s
 ```game.mosh.initModifyItem(itemId,addAmount);```
 
 Here are the parameters:
-* `itemId`: The Document ID for an item in the Compendium. This can be any item in the Compendium!
-* `addAmount`: An integer value describing how many of this item you want to add
+* `itemId` `string`: The Document ID for an item in the Compendium. This can be any item in the Compendium!
+* `addAmount` `number`: An integer value describing how many of this item you want to add
 
 Here is an example macro for adding/increasing the Nightmares condition of a player by 1:
 
