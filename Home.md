@@ -21,4 +21,3 @@ Backlog _(these have not been started or committed to yet)_
 
 ## Information for Developers & Contributors
 * [Actor Functions](https://github.com/Futil/foundry-mothership/wiki/Actor-Functions)
-* Settings _(coming soon)_
