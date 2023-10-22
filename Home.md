@@ -9,7 +9,6 @@ Active Development
 
 Design Phase
 * Adding contractors
-* Weyland Yutani UI Module compatibility
 
 Backlog _(these have not been started or committed to yet)_
 * Update Mothership App JSON ingestion to leverage our new Conditions
