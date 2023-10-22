@@ -20,5 +20,5 @@ Backlog _(these have not been started or committed to yet)_
 * [How can I make a macro?](https://github.com/Futil/foundry-mothership/wiki/How-can-I-make-a-macro%3F)
 
 ## Information for Developers & Contributors
-* Actor Functions _(coming soon)_
+* [Actor Functions](https://github.com/Futil/foundry-mothership/wiki/Actor-Functions)
 * Settings _(coming soon)_
