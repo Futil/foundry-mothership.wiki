@@ -1,6 +1,6 @@
 Hello Wardens!
 
-This page documents the central actor functions _(/module/actor/actor.js)_ that do most of the hard work running things in the background. You may find many of them useful when building new functionality on top of the existing system.
+This page documents all of the settings available in the current system.
 
 ## 1e Rules
 Rule definition.
