@@ -2,7 +2,6 @@ Welcome to the foundry-mothership wiki!
 
 ## Roadmap
 Active Development
-* Tweaking Cover system
 * Updating ships for 1e now that the final version of Shipbreaker's Toolkit is out
 * Updating creatures for 1e now that the final versions of Another Bug Hunt & Unconfirmed Contact Reports are out
 
