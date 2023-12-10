@@ -9,6 +9,7 @@ Design Phase
 * Adding contractors
 
 Backlog _(these have not been started or committed to yet)_
+* Hotbar button for creating characters (PC/NPC)
 * Update Mothership App JSON ingestion to leverage our new Conditions
 * Pets
 * Mods
