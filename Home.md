@@ -2,19 +2,26 @@ Welcome to the foundry-mothership wiki!
 
 ## Roadmap
 Active Development
-* Updating ships for 1e now that the final version of Shipbreaker's Toolkit is out
-* Updating creatures for 1e now that the final versions of Another Bug Hunt & Unconfirmed Contact Reports are out
+* Updating ships for 1e now that the final version of Shipbreaker's Toolkit is out: 
+ - New ship sheet
+ - New macros (Distress Signal, Morale Check, Starting Condition, Maintenance Check, Bankruptcy Check)
+ - New Items (Maintenance Issues)
+* Character Creator
+* Polishing the Mothership App JSON ingestion (refactor and utilize new Conditions)
+* Options to replace any official Rolltable with your own
+* Expand table support to include tables in the world, not just the compendium
 
 Design Phase
-* Adding contractors
+* Updating creatures for 1e now that the final versions of Another Bug Hunt & Unconfirmed Contact Reports are out
+* Redesigned Player Character sheets
 
 Backlog _(these have not been started or committed to yet)_
-* Hotbar button for creating characters (PC/NPC)
-* Update Mothership App JSON ingestion to leverage our new Conditions
+* Contractors
 * Pets
 * Mods
 * Wound-specific conditions _(and associated macros)_
 * Move all written text to _en.json_ and think about possible localization needs
+* Theme options (simple color picker)
 
 ## Information for Wardens
 * System Features _(coming soon)_
