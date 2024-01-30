@@ -4,10 +4,10 @@ Welcome to the foundry-mothership wiki!
 Active Development
 * Updating ships for 1e now that the final version of Shipbreaker's Toolkit is out: 
   - New ship sheet
-  - New macros (Distress Signal, Morale Check, Starting Condition, Maintenance Check, Bankruptcy Check)
-  - New Items (Maintenance Issues)
+  - New macros _(Distress Signal, Morale Check, Starting Condition, Maintenance Check, Bankruptcy Check)_
+  - New Items _(Maintenance Issues)_
 * Character Creator
-* Polishing the Mothership App JSON ingestion (refactor and utilize new Conditions)
+* Polishing the Mothership App JSON ingestion _(refactor and utilize new Conditions)_
 * Options to replace any official Rolltable with your own
 * Expand table support to include tables in the world, not just the compendium
 
