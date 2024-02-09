@@ -24,10 +24,11 @@ Welcome to the foundry-mothership wiki!
 * Move all written text to _en.json_ and think about possible localization needs
 * Theme options (simple color picker)
 
-## Information for Wardens
+## Documentation
+### For Wardens
 * System Features _(coming soon)_
 * System Settings _(coming soon)_
 * [How can I make a macro?](https://github.com/Futil/foundry-mothership/wiki/How-can-I-make-a-macro%3F)
 
-## Information for Developers & Contributors
+### For Developers & Contributors
 * Actor Functions _(coming soon)_
