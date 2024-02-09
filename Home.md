@@ -1,7 +1,7 @@
 Welcome to the foundry-mothership wiki!
 
 ## Roadmap
-Active Development
+### Active Development
 * Updating ships for 1e now that the final version of Shipbreaker's Toolkit is out: 
   - New ship sheet
   - New macros _(Distress Signal, Morale Check, Starting Condition, Maintenance Check, Bankruptcy Check)_
@@ -11,12 +11,12 @@ Active Development
 * Options to replace any official Rolltable with your own
 * Expand table support to include tables in the world, not just the compendium
 
-Design Phase
+### Design Phase
 * Updating creatures for 1e now that the final versions of Another Bug Hunt & Unconfirmed Contact Reports are out
 * Redesigned Player Character sheets
 * Actor Mods _(items that affect actors attributes)_
 
-Backlog _(these have not been started or committed to yet)_
+### Backlog _(these have not been started or committed to yet)_
 * Contractors
 * Pets
 * Wound-specific conditions _(and associated macros)_
