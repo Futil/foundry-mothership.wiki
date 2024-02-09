@@ -10,6 +10,7 @@ Welcome to the foundry-mothership wiki!
 * Polishing the Mothership App JSON ingestion _(refactor and utilize new Conditions)_
 * Options to replace any official Rolltable with your own
 * Expand table support to include tables in the world, not just the compendium
+* Add support for rolling damage for a Weapon without requiring a Combat check
 
 ### Design Phase
 * Updating creatures for 1e now that the final versions of Another Bug Hunt & Unconfirmed Contact Reports are out
