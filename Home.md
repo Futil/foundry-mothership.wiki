@@ -14,11 +14,11 @@ Active Development
 Design Phase
 * Updating creatures for 1e now that the final versions of Another Bug Hunt & Unconfirmed Contact Reports are out
 * Redesigned Player Character sheets
+* Actor Mods _(items that affect actors attributes)_
 
 Backlog _(these have not been started or committed to yet)_
 * Contractors
 * Pets
-* Mods
 * Wound-specific conditions _(and associated macros)_
 * Move all written text to _en.json_ and think about possible localization needs
 * Theme options (simple color picker)
