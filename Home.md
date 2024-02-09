@@ -6,7 +6,7 @@ Active Development
   - New ship sheet
   - New macros _(Distress Signal, Morale Check, Starting Condition, Maintenance Check, Bankruptcy Check)_
   - New Items _(Maintenance Issues)_
-* Character Creator
+* Character Creator _(with customizable inputs on what tables to reference)_
 * Polishing the Mothership App JSON ingestion _(refactor and utilize new Conditions)_
 * Options to replace any official Rolltable with your own
 * Expand table support to include tables in the world, not just the compendium
