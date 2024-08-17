@@ -10,16 +10,9 @@ Welcome to the foundry-mothership wiki!
 ### Design Phase
 * Wound-specific conditions _(and associated macros)_
 * Polishing the Mothership App JSON ingestion _(refactor and utilize new Conditions)_
-* Actor Mods _(items that affect actors attributes)_
-
-### Backlog _(these have not been started or committed to yet)_
-* Contractors
-* Pets
-* Move all written text to _en.json_ and think about possible localization needs
-* Theme options (simple color picker)
 
 ## Long-Term Roadmap
-[Mothership - Foundry VTT System Roadmap](https://docs.google.com/presentation/d/1OVDeJ-kxJTXioGzWhyjHkLPrmj9amXHgJWf3_UYc5v4)
+[Formal Presentation](https://docs.google.com/presentation/d/1OVDeJ-kxJTXioGzWhyjHkLPrmj9amXHgJWf3_UYc5v4)
 
 ## Documentation
 ### For Wardens
