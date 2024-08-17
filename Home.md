@@ -12,7 +12,7 @@ Welcome to the foundry-mothership wiki!
 * Polishing the Mothership App JSON ingestion _(refactor and utilize new Conditions)_
 
 ## Long-Term Roadmap
-[Formal Presentation](https://docs.google.com/presentation/d/1OVDeJ-kxJTXioGzWhyjHkLPrmj9amXHgJWf3_UYc5v4)
+[Our Vision](https://docs.google.com/presentation/d/1OVDeJ-kxJTXioGzWhyjHkLPrmj9amXHgJWf3_UYc5v4)
 
 ## Documentation
 ### For Wardens
