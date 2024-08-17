@@ -1,6 +1,6 @@
 Welcome to the foundry-mothership wiki!
 
-## Roadmap
+## Short-Term Roadmap
 ### Active Development
 * Updating creatures for 1e now that the final versions of Another Bug Hunt & Unconfirmed Contact Reports are out
 * Redesigned Player Character & Creature sheets _(like the new ship sheets)_
@@ -17,6 +17,9 @@ Welcome to the foundry-mothership wiki!
 * Pets
 * Move all written text to _en.json_ and think about possible localization needs
 * Theme options (simple color picker)
+
+## Long-Term Roadmap
+[Mothership - Foundry VTT System Roadmap](https://docs.google.com/presentation/d/1OVDeJ-kxJTXioGzWhyjHkLPrmj9amXHgJWf3_UYc5v4)
 
 ## Documentation
 ### For Wardens
