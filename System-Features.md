@@ -25,7 +25,7 @@ This system has a variety of useful Hotbar macros that let both new and old play
 * `Save` - Use this when you need to avoid certain dangers or trauma
 * `Rest Save` - Use this when you relieve stress by resting in a safe place
 * `Gain Stress` - Use this when you find yourself in troubling circumstances
-* `Relieve Stress` - Use this when yourself breathing a sigh of relief
+* `Relieve Stress` - Use this when you find yourself breathing a sigh of relief
 * `Panic Check` - Use this when you've pushed yourself too far
 * `Cover` - Use this when you've found some protection in the environment
 * `Wound Roll` - Use this to find out how badly you were injured
