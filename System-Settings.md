@@ -5,7 +5,7 @@ This page documents all of the settings available in the current system.
 ## Rolltable Configuration
 ![image](https://github.com/user-attachments/assets/a768b6a8-d968-4bda-8c18-146d261fa86f)
 
-Opens up an advanced configuration dialog where you can enter a replacement for any built-in roll table. Currently, the replacement roll table must exist in a compendium. You can find out how to export roll tables in your world to a compendium [here](https://foundryvtt.com/article/compendium/). You can find out the ID by hovering over the globe icon in the top left of your roll table:
+Opens up an advanced configuration dialog where you can enter a replacement for any built-in roll table. Currently, the replacement roll table must exist in a compendium. You can find out how to export roll tables in your world to a compendium [here](https://foundryvtt.com/article/compendium/). Once you have a suitable table in a compendium, you can find out the ID by hovering over the globe icon in the top left of your roll table (after bringing up the edit dialog):
 
 ![image](https://github.com/user-attachments/assets/09efb0d5-e0d5-41c4-a4fc-a948f02391f5)
 
