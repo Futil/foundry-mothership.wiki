@@ -14,15 +14,15 @@ Here are the parameters:
 Here is what is returned:
 * 
 
-Here is an example macro for rolling a regular Gunshot Wound:
+Here is an example macro for [example 1]:
 
 ```xyz```
 
-Here is an example macro for rolling a Bleeding Wound with Advantage:
+Here is an example macro for [example 2]:
 
 ```xyz```
 
-Here is an example macro for rolling a standard 1e Stress-based panic check:
+Here is an example macro for [example 3]:
 
 ```xyz```
 
@@ -36,15 +36,15 @@ Here are the parameters:
 Here is what is returned:
 * 
 
-Here is an example macro for rolling a regular Gunshot Wound:
+Here is an example macro for [example 1]:
 
 ```xyz```
 
-Here is an example macro for rolling a Bleeding Wound with Advantage:
+Here is an example macro for [example 2]:
 
 ```xyz```
 
-Here is an example macro for rolling a standard 1e Stress-based panic check:
+Here is an example macro for [example 3]:
 
 ```xyz```
 
@@ -58,15 +58,15 @@ Here are the parameters:
 Here is what is returned:
 * 
 
-Here is an example macro for rolling a regular Gunshot Wound:
+Here is an example macro for [example 1]:
 
 ```xyz```
 
-Here is an example macro for rolling a Bleeding Wound with Advantage:
+Here is an example macro for [example 2]:
 
 ```xyz```
 
-Here is an example macro for rolling a standard 1e Stress-based panic check:
+Here is an example macro for [example 3]:
 
 ```xyz```
 
@@ -80,15 +80,15 @@ Here are the parameters:
 Here is what is returned:
 * 
 
-Here is an example macro for rolling a regular Gunshot Wound:
+Here is an example macro for [example 1]:
 
 ```xyz```
 
-Here is an example macro for rolling a Bleeding Wound with Advantage:
+Here is an example macro for [example 2]:
 
 ```xyz```
 
-Here is an example macro for rolling a standard 1e Stress-based panic check:
+Here is an example macro for [example 3]:
 
 ```xyz```
 
@@ -102,15 +102,15 @@ Here are the parameters:
 Here is what is returned:
 * 
 
-Here is an example macro for rolling a regular Gunshot Wound:
+Here is an example macro for [example 1]:
 
 ```xyz```
 
-Here is an example macro for rolling a Bleeding Wound with Advantage:
+Here is an example macro for [example 2]:
 
 ```xyz```
 
-Here is an example macro for rolling a standard 1e Stress-based panic check:
+Here is an example macro for [example 3]:
 
 ```xyz```
 
@@ -124,15 +124,15 @@ Here are the parameters:
 Here is what is returned:
 * 
 
-Here is an example macro for rolling a regular Gunshot Wound:
+Here is an example macro for [example 1]:
 
 ```xyz```
 
-Here is an example macro for rolling a Bleeding Wound with Advantage:
+Here is an example macro for [example 2]:
 
 ```xyz```
 
-Here is an example macro for rolling a standard 1e Stress-based panic check:
+Here is an example macro for [example 3]:
 
 ```xyz```
 
@@ -146,15 +146,15 @@ Here are the parameters:
 Here is what is returned:
 * 
 
-Here is an example macro for rolling a regular Gunshot Wound:
+Here is an example macro for [example 1]:
 
 ```xyz```
 
-Here is an example macro for rolling a Bleeding Wound with Advantage:
+Here is an example macro for [example 2]:
 
 ```xyz```
 
-Here is an example macro for rolling a standard 1e Stress-based panic check:
+Here is an example macro for [example 3]:
 
 ```xyz```
 
@@ -168,15 +168,15 @@ Here are the parameters:
 Here is what is returned:
 * 
 
-Here is an example macro for rolling a regular Gunshot Wound:
+Here is an example macro for [example 1]:
 
 ```xyz```
 
-Here is an example macro for rolling a Bleeding Wound with Advantage:
+Here is an example macro for [example 2]:
 
 ```xyz```
 
-Here is an example macro for rolling a standard 1e Stress-based panic check:
+Here is an example macro for [example 3]:
 
 ```xyz```
 
@@ -190,15 +190,15 @@ Here are the parameters:
 Here is what is returned:
 * 
 
-Here is an example macro for rolling a regular Gunshot Wound:
+Here is an example macro for [example 1]:
 
 ```xyz```
 
-Here is an example macro for rolling a Bleeding Wound with Advantage:
+Here is an example macro for [example 2]:
 
 ```xyz```
 
-Here is an example macro for rolling a standard 1e Stress-based panic check:
+Here is an example macro for [example 3]:
 
 ```xyz```
 
@@ -212,15 +212,15 @@ Here are the parameters:
 Here is what is returned:
 * 
 
-Here is an example macro for rolling a regular Gunshot Wound:
+Here is an example macro for [example 1]:
 
 ```xyz```
 
-Here is an example macro for rolling a Bleeding Wound with Advantage:
+Here is an example macro for [example 2]:
 
 ```xyz```
 
-Here is an example macro for rolling a standard 1e Stress-based panic check:
+Here is an example macro for [example 3]:
 
 ```xyz```
 
@@ -234,15 +234,15 @@ Here are the parameters:
 Here is what is returned:
 * 
 
-Here is an example macro for rolling a regular Gunshot Wound:
+Here is an example macro for [example 1]:
 
 ```xyz```
 
-Here is an example macro for rolling a Bleeding Wound with Advantage:
+Here is an example macro for [example 2]:
 
 ```xyz```
 
-Here is an example macro for rolling a standard 1e Stress-based panic check:
+Here is an example macro for [example 3]:
 
 ```xyz```
 
@@ -256,15 +256,15 @@ Here are the parameters:
 Here is what is returned:
 * 
 
-Here is an example macro for rolling a regular Gunshot Wound:
+Here is an example macro for [example 1]:
 
 ```xyz```
 
-Here is an example macro for rolling a Bleeding Wound with Advantage:
+Here is an example macro for [example 2]:
 
 ```xyz```
 
-Here is an example macro for rolling a standard 1e Stress-based panic check:
+Here is an example macro for [example 3]:
 
 ```xyz```
 
@@ -278,15 +278,15 @@ Here are the parameters:
 Here is what is returned:
 * 
 
-Here is an example macro for rolling a regular Gunshot Wound:
+Here is an example macro for [example 1]:
 
 ```xyz```
 
-Here is an example macro for rolling a Bleeding Wound with Advantage:
+Here is an example macro for [example 2]:
 
 ```xyz```
 
-Here is an example macro for rolling a standard 1e Stress-based panic check:
+Here is an example macro for [example 3]:
 
 ```xyz```
 
@@ -300,15 +300,15 @@ Here are the parameters:
 Here is what is returned:
 * 
 
-Here is an example macro for rolling a regular Gunshot Wound:
+Here is an example macro for [example 1]:
 
 ```xyz```
 
-Here is an example macro for rolling a Bleeding Wound with Advantage:
+Here is an example macro for [example 2]:
 
 ```xyz```
 
-Here is an example macro for rolling a standard 1e Stress-based panic check:
+Here is an example macro for [example 3]:
 
 ```xyz```
 
@@ -322,15 +322,15 @@ Here are the parameters:
 Here is what is returned:
 * 
 
-Here is an example macro for rolling a regular Gunshot Wound:
+Here is an example macro for [example 1]:
 
 ```xyz```
 
-Here is an example macro for rolling a Bleeding Wound with Advantage:
+Here is an example macro for [example 2]:
 
 ```xyz```
 
-Here is an example macro for rolling a standard 1e Stress-based panic check:
+Here is an example macro for [example 3]:
 
 ```xyz```
 
@@ -344,15 +344,15 @@ Here are the parameters:
 Here is what is returned:
 * 
 
-Here is an example macro for rolling a regular Gunshot Wound:
+Here is an example macro for [example 1]:
 
 ```xyz```
 
-Here is an example macro for rolling a Bleeding Wound with Advantage:
+Here is an example macro for [example 2]:
 
 ```xyz```
 
-Here is an example macro for rolling a standard 1e Stress-based panic check:
+Here is an example macro for [example 3]:
 
 ```xyz```
 
@@ -366,14 +366,14 @@ Here are the parameters:
 Here is what is returned:
 * 
 
-Here is an example macro for rolling a regular Gunshot Wound:
+Here is an example macro for [example 1]:
 
 ```xyz```
 
-Here is an example macro for rolling a Bleeding Wound with Advantage:
+Here is an example macro for [example 2]:
 
 ```xyz```
 
-Here is an example macro for rolling a standard 1e Stress-based panic check:
+Here is an example macro for [example 3]:
 
 ```xyz```
