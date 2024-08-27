@@ -16,7 +16,8 @@ Mothership was initially released as a standalone zine, now lovingly referred to
 * We removed a lot of weird edge cases to the rules and streamlined how combat and violent encounters work
 
 ## The Mothership Style
-Description.
+![image](https://github.com/user-attachments/assets/269d3835-1c30-4a31-884e-aefb93d6e3ea)
+The layout and presentation of our system aims to reflect the function-over-form, minimalist design found in the Mothership books and character sheets.
 
 ## Hotbar Macros
 Description.
