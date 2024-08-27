@@ -35,5 +35,8 @@ This system has a variety of useful Hotbar macros that let both new and old play
 Description.
 
 ## Popular House Rules
-![image](https://github.com/user-attachments/assets/587738a6-2926-4074-bf2b-eb4376d80622)
-Rule definition.
+![image](https://github.com/user-attachments/assets/67ac7300-0f78-44cd-a63e-ee24c654b374)
+We support a few of the most popular house rules for Mothership. You can enable these in the settings menu.
+* Calm for Mothership by [traaa.sh](https://www.traaa.sh/): [Link](https://www.traaa.sh/calm-for-mothership)
+* Android Calm Table by @Amputret on the Mothership Discord: [Link](https://docs.google.com/spreadsheets/d/1DEzaacFv9Bo4_cB5x9uNkyjQ6BCX61e2NwAETBNcMto/edit?gid=0#gid=0)
+* Encumbrance by [traaa.sh](https://www.traaa.sh/): [Link](https://www.traaa.sh/mothership-house-rules)
