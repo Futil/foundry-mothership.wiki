@@ -35,4 +35,5 @@ This system has a variety of useful Hotbar macros that let both new and old play
 Description.
 
 ## Popular House Rules
+![image](https://github.com/user-attachments/assets/587738a6-2926-4074-bf2b-eb4376d80622)
 Rule definition.
