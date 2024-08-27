@@ -40,7 +40,7 @@ Our system is designed in an intuitive way, letting you focus on the unfolding s
 
 `Character Sheets`
 * Everything on the character sheet is clickable, launching the relevant action
-* Raise (left-click) and lower (right-click) values directly from the sheet: Condition severity, weapon ammo, weapon shots loaded, armor oxygen remaining, item quantities
+* Raise (left-click) and lower (right-click) values directly from the sheet: Condition severity, weapon ammo, weapon shots loaded, armor oxygen remaining, and item quantities
 
 `Ships`
 * Full sidebar with useful macros for ship management and combat
