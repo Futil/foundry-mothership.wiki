@@ -51,12 +51,12 @@ This turns off the house rule related to encumbrance by [traaa.sh](https://www.t
 ## Use Calm?
 ![image](https://github.com/user-attachments/assets/51cd4721-bffb-4367-897c-c9ee302cb200)
 
-This turns on Calm for Mothership by [traaa.sh](https://www.traaa.sh/): [Link](https://www.traaa.sh/calm-for-mothership)
+Disabled by default, this turns on Calm for Mothership by [traaa.sh](https://www.traaa.sh/): [Link](https://www.traaa.sh/calm-for-mothership)
 
 ## Use Android Panic Tables?
 ![image](https://github.com/user-attachments/assets/f786a43e-483e-4fab-9398-42746674a771)
 
-This turns on Android panic tables for both Panic and Calm:
+Disabled by default, this turns on Android panic tables for both Panic and Calm:
 * Android Calm Table by @Amputret on the Mothership Discord: [Link](https://docs.google.com/spreadsheets/d/1DEzaacFv9Bo4_cB5x9uNkyjQ6BCX61e2NwAETBNcMto/edit?gid=0#gid=0)
 * Android Panic Table by Fiona: [Link](https://miro.medium.com/v2/resize:fit:4800/format:webp/1*nYfDLokHhTimKYP8MWycDA.png)
 
