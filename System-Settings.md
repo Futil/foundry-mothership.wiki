@@ -30,35 +30,37 @@ Enables all systems to use the First Edition version of the rules. Checked by de
 * `Double the damage result` - Multiplies the damage result value by 2
 * `Double the damage dice` - Rolls an additional set of damage die, adding to the result
 * `Maximum possible damage result` - No roll occurs, you deal highest possible damage
-* `Defer to each weapon's critical damage` - Each weapon has a configurable critical damage field, allowing 
+* `Defer to each weapon's critical damage` - Use the configurable critical damage fields in each weapon
 * `No critical damage` - No bonus applied when a critical occurs
 
 ## Damage Dice Theme
 ![image](https://github.com/user-attachments/assets/ebc0ef54-63f6-4318-b52a-0d5d024fe7ff)
 
-Rule definition.
+If you have DiceSoNice installed, enter the theme of the dice you want for dealing damage. By default, this is set to the theme included with our system.
 
 ## Panic Die Theme
 ![image](https://github.com/user-attachments/assets/3bcdc227-71fd-4e49-ad87-a60f69a01e0c)
 
-Rule definition.
+If you have DiceSoNice installed, enter the theme of the dice you want for making a panic check. By default, this is set to the theme included with our system.
 
 ## Hide Weight
 ![image](https://github.com/user-attachments/assets/8b465492-014d-4246-a65f-53c8cf4f4f17)
 
-Rule definition.
+This turns off the house rule related to encumbrance by [traaa.sh](https://www.traaa.sh/): [Link](https://www.traaa.sh/mothership-house-rules)
 
 ## Use Calm?
 ![image](https://github.com/user-attachments/assets/51cd4721-bffb-4367-897c-c9ee302cb200)
 
-Rule definition.
+This turns on Calm for Mothership by [traaa.sh](https://www.traaa.sh/): [Link](https://www.traaa.sh/calm-for-mothership)
 
 ## Use Android Panic Tables?
 ![image](https://github.com/user-attachments/assets/f786a43e-483e-4fab-9398-42746674a771)
 
-Rule definition.
+This turns on Android panic tables for both Panic and Calm:
+* Android Calm Table by @Amputret on the Mothership Discord: [Link](https://docs.google.com/spreadsheets/d/1DEzaacFv9Bo4_cB5x9uNkyjQ6BCX61e2NwAETBNcMto/edit?gid=0#gid=0)
+* Android Panic Table by Fiona: [Link](https://miro.medium.com/v2/resize:fit:4800/format:webp/1*nYfDLokHhTimKYP8MWycDA.png)
 
 ## Auto Stress Gain on Failures?
 ![image](https://github.com/user-attachments/assets/81669026-c11a-4806-b53e-0cb21ef50e6e)
 
-Rule definition.
+Mothership prescribes gaining panic when failing rolls. Enabled by default, uncheck this to no longer automatically apply stress in these cases.
