@@ -24,22 +24,41 @@ Enables all systems to use the First Edition version of the rules. Checked by de
 * `Currently selected token(s) in the scene` - To select token(s), click or draw a box around token(s) in the current scene.
 
 ## Critical Hit Damage
-Rule definition.
+![image](https://github.com/user-attachments/assets/5bf2a5b3-9ff7-4c8c-a439-c36c751fe1de)
+
+* `Roll with advantage` - Rolls twice and keeps the highest result
+* `Double the damage result` - Multiplies the damage result value by 2
+* `Double the damage dice` - Rolls an additional set of damage die, adding to the result
+* `Maximum possible damage result` - No roll occurs, you deal highest possible damage
+* `Defer to each weapon's critical damage` - Each weapon has a configurable critical damage field, allowing 
+* `No critical damage` - No bonus applied when a critical occurs
 
 ## Damage Dice Theme
+![image](https://github.com/user-attachments/assets/ebc0ef54-63f6-4318-b52a-0d5d024fe7ff)
+
 Rule definition.
 
 ## Panic Die Theme
+![image](https://github.com/user-attachments/assets/3bcdc227-71fd-4e49-ad87-a60f69a01e0c)
+
 Rule definition.
 
 ## Hide Weight
+![image](https://github.com/user-attachments/assets/8b465492-014d-4246-a65f-53c8cf4f4f17)
+
 Rule definition.
 
 ## Use Calm?
+![image](https://github.com/user-attachments/assets/51cd4721-bffb-4367-897c-c9ee302cb200)
+
 Rule definition.
 
 ## Use Android Panic Tables?
+![image](https://github.com/user-attachments/assets/f786a43e-483e-4fab-9398-42746674a771)
+
 Rule definition.
 
 ## Auto Stress Gain on Failures?
+![image](https://github.com/user-attachments/assets/81669026-c11a-4806-b53e-0cb21ef50e6e)
+
 Rule definition.
