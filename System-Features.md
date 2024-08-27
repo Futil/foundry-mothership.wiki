@@ -19,7 +19,7 @@ The layout and presentation of our system aims to reflect the function-over-form
 
 ## Hotbar Macros
 ![image](https://github.com/user-attachments/assets/bfa89c9a-6dbe-40e6-a6c6-9a301a37003f)
-This system has a variety of useful Hotbar macros that let both new and old players quickly navigate various checks, saves, and other grave situations. Each macro brings up multi-page forms that explain what's happening and offer selectable options dynamically.
+This system has a variety of useful Hotbar macros that let both new and old players quickly navigate various checks, saves, and other grave situations. Each macro brings up multi-page forms that explain what's happening and offer dynamic options.
 * `Character Creator` _(coming soon)_
 * `Stat Check` - Use this when you want to do something and the price for failure is high
 * `Save` - Use this when you need to avoid certain dangers or trauma
