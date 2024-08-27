@@ -11,7 +11,7 @@ Mothership was initially released as a standalone zine, now lovingly referred to
 * Character levels have been removed all together
 * All the classes have been rebalanced and skill selection has become much more specialized
 * The Stress & Panic system has been rebalanced
-* We removed a lot of weird edge cases to the rules and streamlined how combat and violent encounters work
+* Removed a lot of weird edge cases to the rules and streamlined how combat and violent encounters work
 
 ## The Mothership Style
 ![image](https://github.com/user-attachments/assets/269d3835-1c30-4a31-884e-aefb93d6e3ea)
