@@ -18,7 +18,10 @@ To substitute an official table for your own, delete the existing ID in the menu
 Enables all systems to use the First Edition version of the rules. Checked by default.
 
 ## Macro Target
-Rule definition.
+![image](https://github.com/user-attachments/assets/3eae1c86-36a6-4850-adec-5bfbd2bce6b6)
+
+* `Currently selected character for the player` - To select a character, modify your User Configuration in the Players menu located in the lower-left of the interface.
+* `Currently selected token(s) in the scene` - To select token(s), click or draw a box around token(s) in the current scene.
 
 ## Critical Hit Damage
 Rule definition.
