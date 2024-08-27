@@ -39,4 +39,5 @@ Description.
 We support a few of the most popular house rules for Mothership. You can enable these in the settings menu.
 * Calm for Mothership by [traaa.sh](https://www.traaa.sh/): [Link](https://www.traaa.sh/calm-for-mothership)
 * Android Calm Table by @Amputret on the Mothership Discord: [Link](https://docs.google.com/spreadsheets/d/1DEzaacFv9Bo4_cB5x9uNkyjQ6BCX61e2NwAETBNcMto/edit?gid=0#gid=0)
+* Android Panic Table by Fiona: [Link](https://miro.medium.com/v2/resize:fit:4800/format:webp/1*nYfDLokHhTimKYP8MWycDA.png)
 * Encumbrance by [traaa.sh](https://www.traaa.sh/): [Link](https://www.traaa.sh/mothership-house-rules)
