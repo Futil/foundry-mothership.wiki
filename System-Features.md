@@ -34,6 +34,7 @@ This system has a variety of useful Hotbar macros that let both new and old play
 ## Quality-of-Life Automation
 
 Our system is designed in an intuitive way, letting you focus on the unfolding story of your game instead of editing your character sheet or focusing on technical details.
+
 `Chat Cards`
 * Clickable macros exist for all chat cards, allowing any player to launch the next action with one click
 `Character Sheets`
