@@ -32,14 +32,16 @@ This system has a variety of useful Hotbar macros that let both new and old play
 * `Death Save` - Hopefully you don't need to use this 
 
 ## Quality-of-Life Automation
-
+![image](https://github.com/user-attachments/assets/14f799cb-eaff-4cfd-bf22-fd41b1f6ebea)
 Our system is designed in an intuitive way, letting you focus on the unfolding story of your game instead of editing your character sheet or focusing on technical details.
 
 `Chat Cards`
 * Clickable macros exist for all chat cards, allowing any player to launch the next action with one click
+
 `Character Sheets`
 * Everything on the character sheet is clickable, launching the relevant action
 * Raise (left-click) and lower (right-click) values directly from the sheet: Condition severity, weapon ammo, weapon shots loaded, armor oxygen remaining, item quantities
+
 `Ships`
 * Full sidebar with useful macros for ship management and combat
 
