@@ -30,7 +30,7 @@ Enables all systems to use the First Edition version of the rules. Checked by de
 * `Double the damage result` - Multiplies the damage result value by 2
 * `Double the damage dice` - Rolls an additional set of damage die, adding to the result
 * `Maximum possible damage result` - No roll occurs, you deal highest possible damage
-* `Defer to each weapon's critical damage` - Roll the critical damage field in each weapon
+* `Defer to each weapon's critical damage` - Roll the critical damage specified in each weapon
 * `No critical damage` - No bonus applied when a critical occurs
 
 ## Damage Dice Theme
