@@ -1,3 +1,5 @@
+# Use the character generator on a character sheet
+
 ## Steps:
 1. Open character creator
 2. Select class
@@ -68,9 +70,86 @@ To save the character with the current values, (if something is missing/not roll
 ![image](https://github.com/user-attachments/assets/b8d5f722-bed5-4ff3-8f1b-245d3474719e)
 
 
-## How to create a new class
-Explanation W.I.P. (UNDER CONSTRUCTION)
+# How to create a new class for the character generator
+The class is a new item type introduced in version 0.5.25 that define the attributes, advancement and options of a class in mothership. 
+
+To create a new class simply create a new item of type class: 
 
 ![image](https://github.com/user-attachments/assets/8e223e60-8aa6-4a5b-a6fd-ccb7223335bc)
 
 ![image](https://github.com/user-attachments/assets/989f4cb5-a957-4311-844f-61605e4ba430)
+
+The "class item type", from now on just only "class" have the following elements/sections:
+
+![image](https://github.com/user-attachments/assets/5ef61d58-a64a-4d26-a9d3-f37e9f121f82)
+
+## 1. Name
+This is where you define the name of your class, ie: Marine, Teamster, Android, etc
+
+## 2. Atributes
+Here you can define Fixed increment/decrement for each atribute in addition to the standard 2d10+25. For example a Marine would have a 10 in combat here and an android +20 to intellect.
+
+## 3. Wounds
+This are the extra wounds the class have on top of the normal 2. so a marine would have 1 here, but a teamster just 0. if for some reason you want a class with 1 wound you'll need to write -1 wounds here.
+
+## 4. Saves
+Saves are similar to attributes, we write here the increment/decrement for each save in addition to the standar 2d10+10. For example for a Marine we need 10 Body save and  20 Fear save.
+
+## 5. Robotic status
+This is a boolean check to specify if this class is robotic, like the android, or not. 
+
+## 6. Trauma response
+In this text box we can write the trauma response for the class. It will be copied over the character sheet.
+
+## 7. Desciption
+This is a textbox for flavor text for your class. This text will not be reflected over the character sheet.
+
+## 8. "Stats & Saves"
+This part is to define the optional stat and saves, like the one for the android: -10 to 1 stat. To do that first we click on the "+ Add option" text, and a litle pop-up apear where we can select the value (can be positive or negative) and the stats and saves that can be choosen for that value.
+For the android we need to configure it like in the picture, and the click create:
+
+![image](https://github.com/user-attachments/assets/0844a135-d87b-482a-84ad-decb873e8a58)
+
+That will create the following row: 
+
+![image](https://github.com/user-attachments/assets/f96c992b-e9dd-40d4-95a2-72ed04103d52)
+
+This row can not be edited later (for now) and the row need to be deleted and recreated if an error was made.
+
+## 9. Fixed Skills
+This is a list of skill always granted by the class, in order to add skills to this list you need to drag a "Skill item" from a world element or a compendium into the empty space bellow.
+
+For example, for the Marine we need: Military Training and Athletic, and it would look like this:
+![image](https://github.com/user-attachments/assets/b7c578f4-ece9-491b-b25c-6b7bb45c778c)
+
+
+## 10. Selected Skills
+In this section we can define set of skills that can be selected by the player based on the rank of the skills,
+Trained, Expert and Master will grant the player only the skills defined by the number. But Expert Set and Master Set will grant the player the master or expert skills and the necesary prerequisites (the player can choose the prerequisite in case of multiple ones exist). 
+To enable the selected skills simply write the number of skills you want the player to be hable to choose. 
+
+For example, the Scientist should look like this:
+![image](https://github.com/user-attachments/assets/b18757df-547f-4621-beb1-2a325982e818)
+
+## 11. Optional Skills
+This sections is similar to the selected skills but you can have groups and on each group a set of options, the player will then choose one of the options of the group to apply it to its character. To add a group simply click on "+Add group" and a list will apear with an empty/editable row. 
+In the row you can provide a name for the option, and similarly to "Selected Skills": Trained, Expert, Master, Expert set and Master set. But we also have "Skills" that are fixed skills, to add them to the option simply drag and drop them. When you are happy with the option click the save button. 
+
+Once created the options can not be edited (for now) but you can always delete the option and recreate it. 
+
+To delete a group of options click on the trash icon on the header of the group. 
+
+For example, an Android that have Bonus: 1 Expert Skill OR: 2 Trained Skills will look like this:
+![image](https://github.com/user-attachments/assets/bb642840-23b7-4cb3-8bcc-2c31b3c1ac2c)
+
+## 12. Tables
+In this section we can cofigure the item tables to be use: Trinket table, Patch table and Loadout Table. 
+Write on the corresponding text entry the full UUID of the table, if you are using a compendium it should look something like this:
+
+![image](https://github.com/user-attachments/assets/a76e0811-fbcc-4736-85c4-1647a43ed992)
+
+
+## 13. Common Skills
+
+This last section is a list of common skills for the class to be use on random character generator, and quick npc generator that are yet to be implemented. (yes, random NPC generator with full character sheet is comming, ^_^, but dont go telling anybody)
+
