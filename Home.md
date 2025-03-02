@@ -18,6 +18,7 @@ Welcome to the foundry-mothership wiki!
 ### For Wardens
 * [System Features](https://github.com/Futil/foundry-mothership/wiki/System-Features)
 * [System Settings](https://github.com/Futil/foundry-mothership/wiki/System-Settings)
-* [How can I make a macro?](https://github.com/Futil/foundry-mothership/wiki/How-can-I-make-a-macro%3F)
+* [How to make a macro](https://github.com/Futil/foundry-mothership/wiki/How-to-make-a-macro)
+* [How to use the character creator](https://github.com/Futil/foundry-mothership/wiki/How-to-use-the-character-creator)
 ### For Developers & Contributors
 * Actor Functions _(coming soon)_
