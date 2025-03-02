@@ -20,7 +20,6 @@ The layout and presentation of our system aims to reflect the function-over-form
 ## Hotbar Macros
 ![image](https://github.com/user-attachments/assets/bfa89c9a-6dbe-40e6-a6c6-9a301a37003f)
 This system has a variety of useful Hotbar macros that let both new and old players quickly navigate various checks, saves, and other grave situations. Each macro brings up multi-page forms that explain what's happening and offer dynamic options.
-* `Character Creator` _(coming soon)_
 * `Stat Check` - Use this when you want to do something and the price for failure is high
 * `Save` - Use this when you need to avoid certain dangers or trauma
 * `Rest Save` - Use this when you relieve stress by resting in a safe place
@@ -39,6 +38,7 @@ Our system is designed in an intuitive way, letting you focus on the unfolding s
 * Clickable macros exist for all chat cards, allowing any player to launch the next action with 1 click
 
 `Character Sheets`
+* Character creation is automated, leveraging content modules that contain classes if you have them installed
 * Everything on the character sheet is clickable, launching the relevant action
 * Raise (left-click) and lower (right-click) values directly from the sheet: Condition severity, weapon ammo, weapon shots loaded, armor oxygen remaining, and item quantities
 
