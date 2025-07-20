@@ -21,4 +21,5 @@ Welcome to the foundry-mothership wiki!
 * [How to make a macro](https://github.com/Futil/foundry-mothership/wiki/How-to-make-a-macro)
 * [How to use the character creator](https://github.com/Futil/foundry-mothership/wiki/How-to-use-the-character-creator)
 ### For Developers & Contributors
+* [Community Module Policy](https://github.com/Futil/foundry-mothership/wiki/Community-Module-Policy)
 * Actor Functions _(coming soon)_
