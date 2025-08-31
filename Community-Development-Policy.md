@@ -1,6 +1,6 @@
 We're incredibly grateful for the passionate community around this system, and we're happy to support creators who want to build content for it. Here's our official stance on third-party modules or system conversions:
 
-:white_check_mark: You are welcome to release modules-free or paid-that work with our system.
+:white_check_mark: You are welcome to release modules or systems, free or paid, that work with our system.
 
 We believe in supporting creativity, and we're excited to see what people make using our framework. You do not need to ask us for permission in advance, and we place no restrictions on whether your modules or systems are commercial or free.
 
